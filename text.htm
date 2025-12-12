@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket Verification</title>
+    <style>
+    body {
+    font-family: Arial, sans-serif;
+    background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),  /* HII INAFIFISHA */
+    url("111.jpg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(57, 30, 130);
+}
+
+
+        .box {
+            background: rgba(255,255,255,0.15);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            width: 300px;
+        }
+        input {
+            width: 90%;
+            padding: 12px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px 25px;
+            background: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            color: #4c1d95;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #e5e5e5;
+        }
+        #result {
+            margin-top: 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Ingiza Password ya Ticket</h2>
+    <input type="password" id="pass" placeholder="Weka password hapa...">
+    <button onclick="verify()">THIBITISHA</button>
+    <p id="result"></p>
+</div>
+
+<script>
+    function verify() {
+        const correctPassword = "Freshers@eastc2025"; // <<< BADILISHA PASSWORD HAPA
+        const userInput = document.getElementById("pass").value;
+
+        if (userInput === correctPassword) {
+            window.location.href = "halali.html";  // HAPA NDO INAPELEKA KWENYE PAGE YA PILI
+        } else {
+            document.getElementById("result").innerHTML = "❌ Password si sahihi!";
+        }
+    }
+</script>
+
+</body>
+</html>
